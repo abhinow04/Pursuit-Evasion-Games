@@ -3,8 +3,8 @@ import assign
 import initialise_game
 
 N = 2 
-n = 2 
-m = 1 
+n = 5 
+m = 4 
 v = np.ones(m) 
 u = np.ones(n) 
 r = 1 
